@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReezTech — Jasa 3D Print</title>
+<meta name="description" content="ReezTech: jasa 3D print di Medan untuk prototipe, part fungsional, casing elektronik, miniatur, dan props cosplay. Konsultasi gratis via email atau toko online.">
+<meta name="theme-color" content="#062A5C">
+<link rel="icon" href="./favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ReezTech — Jasa 3D Print">
+<meta property="og:description" content="Jasa 3D print di Medan: wujudkan ide Anda jadi nyata lewat prototipe, part fungsional, miniatur, dan custom print.">
+<meta property="og:image" content="./assets/img/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="./assets/img/cutout/model-drone-mq9.webp">
+<link rel="stylesheet" href="./css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"ReezTech","description":"Jasa 3D print di Medan: elektronika, robotika, drone, dan custom print","email":"reeztechcorp@gmail.com","telephone":"+6287785977081","address":{"@type":"PostalAddress","addressLocality":"Medan","addressCountry":"ID"},"areaServed":{"@type":"City","name":"Medan"},"sameAs":["https://www.tokopedia.com/reeztech","https://shopee.co.id/reeztech"]}
+</script>
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <svg viewBox="0 0 100 100" width="96" height="96">
+    <defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B4A9E"/><stop offset="1" stop-color="#F47B20"/></linearGradient></defs>
+    <circle cx="50" cy="50" r="40" fill="none" stroke="url(#lg1)" stroke-width="6" stroke-linecap="round" class="loader-ring"/>
+  </svg>
+</div>
+
+<!-- Navbar -->
+<header class="nav" id="nav">
+  <div class="container nav-in">
+    <a href="#beranda" class="brand" aria-label="ReezTech — ke beranda">
+      <img src="./assets/img/logo-mark.png" alt="" width="40" height="40">
+      <span class="brand-t"><span class="c-navy">Reez</span><span class="c-orange">Tech</span></span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Menu utama">
+      <a href="#beranda">Beranda</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#galeri">Galeri</a>
+      
+      <a href="#proses">Proses</a>
+      <a href="#material">Material</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#kontak">Kontak</a>
+      <a class="btn btn-orange btn-sm" data-wa data-msg="Halo ReezTech, saya ingin konsultasi soal 3D print." href="#kontak">Konsultasi Gratis</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" id="beranda">
+  <div class="hero-bg" aria-hidden="true">
+    <svg class="orb orb-a" viewBox="0 0 400 400"><circle cx="200" cy="200" r="170" fill="none" stroke="url(#og1)" stroke-width="22"/><defs><linearGradient id="og1" x1="0" x2="1"><stop offset=".5" stop-color="#3FA9E0"/><stop offset=".5" stop-color="#F47B20"/></linearGradient></defs></svg>
+    <svg class="circuit circuit-a" viewBox="0 0 300 120" fill="none" stroke="#F47B20" stroke-width="2"><path d="M0 100 H80 L110 70 H210"/><circle cx="218" cy="70" r="7"/><path d="M0 60 H50 L70 40 H140"/><circle cx="148" cy="40" r="7"/></svg>
+  </div>
+  <div class="container hero-in">
+    <div class="hero-txt reveal">
+      <p class="eyebrow eyebrow-light">Jasa 3D Print di Medan • Prototype • Custom Part</p>
+      <h1>Wujudkan Ide Anda Jadi <span class="c-orange">Nyata</span></h1>
+      <p class="lead">ReezTech adalah jasa 3D print di Medan untuk prototipe fungsional, casing elektronik, miniatur, sampai props cosplay. Kami mencetak ide Anda dengan presisi, dari konsultasi sampai barang sampai di tangan.</p>
+      <div class="cta-row">
+        <a href="#galeri" class="btn btn-orange">Lihat Karya</a>
+        <a href="#kontak" class="btn btn-ghost" data-wa data-msg="Halo ReezTech, saya ingin pesan cetak 3D.">Chat via WhatsApp <svg class="ico-rocket" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19l-1.5 1.5M14 10l-4 4M9 15c-2 .5-3 2-3 4 2 0 3.5-1 4-3M14.5 9.5C17 7 19 5 21 3c0 3-1.5 6.5-4.5 9L14.5 9.5zM12 6.5C10 6 8 6.5 6 9l3 3"/></svg></a>
+      </div>
+      <p class="tagline">Electronics • Robotics • Drone • 3D Print</p>
+    </div>
+    <div class="hero-vis reveal" aria-label="Karya ReezTech berputar 3D. Geser untuk memutar.">
+      <div class="disc" aria-hidden="true"></div>
+      <div class="stage" id="stage">
+        <div class="ring" id="ring"></div>
+      </div>
+      <div class="ring-name" id="ringName" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ANGKA -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat reveal"><b class="count" data-count="50" data-suffix="+">50+</b><span>Proyek selesai</span></div>
+    <div class="stat reveal"><b class="count">Printed on Bambulab A1</b><span>High Quality 3D Printer with High Quality Filament</span></div>
+  </div>
+</section>
+
+<!-- PROYEK UNGGULAN -->
+<section class="sec sec-navy feat-sec" id="proyek">
+  <div class="container">
+    <header class="sec-h reveal">
+      <p class="eyebrow eyebrow-light">Proyek Unggulan</p>
+      <h2><span class="c-white">Dirancang, Dicetak,</span> <span class="c-orange">Dirakit</span></h2>
+      <p class="p-light">Bukan sekadar mencetak. Kami merancang model CAD sampai produk jadi, lengkap dengan tampak terurai dan terakit.</p>
+    </header>
+
+    <article class="feat reveal" data-proj>
+      <div class="feat-stage">
+        <span class="badge">Unggulan 01</span>
+        <div class="disc" aria-hidden="true"></div>
+        <img class="proj-img" src="./assets/img/cutout/kr260-case-terurai.webp" alt="Tampak terurai casing KR260: tutup atas, papan Kria KR260 dengan heatsink merah, tutup bawah, dan kaki" width="1400" height="1083">
+      </div>
+      <div class="feat-txt">
+        <p class="eyebrow eyebrow-light">Casing Elektronik</p>
+        <h3>Casing Kustom Kria KR260</h3>
+        <p>Casing dua bagian untuk papan Kria KR260: kisi kipas heksagonal, slot ventilasi samping, serta bukaan port dan header yang presisi, lengkap dengan penutup bawah dan kaki.</p>
+        <ul class="chips"><li>Ventilasi heksagonal</li><li>Bukaan port presisi</li><li>Penutup bawah + kaki</li><li>Dicetak 3D</li></ul>
+        <div class="proj-views" role="group" aria-label="Pilih tampilan casing KR260">
+          <button type="button" class="pv on" data-src="kr260-case-depan" data-alt="Casing KR260 terakit, tampak depan dengan kisi kipas heksagonal dan bukaan port">Terakit (depan)</button>
+          <button type="button" class="pv" data-src="kr260-case-belakang" data-alt="Casing KR260 terakit, tampak belakang dengan slot ventilasi dan bukaan konektor">Terakit (belakang)</button>
+          <button type="button" class="pv" data-src="kr260-case-terurai" data-alt="Tampak terurai casing KR260: tutup atas, papan Kria KR260 dengan heatsink merah, tutup bawah, dan kaki">Terurai</button>
+        </div>
+        <a class="btn btn-orange" data-wa data-msg="Halo ReezTech, saya tertarik membuat casing kustom seperti casing KR260." href="#kontak">Buat casing serupa</a>
+      </div>
+    </article>
+
+    <article class="feat feat-rev reveal" data-proj>
+      <div class="feat-stage">
+        <span class="badge">Unggulan 02</span>
+        <div class="disc" aria-hidden="true"></div>
+        <img class="proj-img" src="./assets/img/cutout/biodetect-terurai.webp" alt="Tampak terurai Custom Chassis Robot: roda, rangka, tiang, dudukan ponsel, dan kotak elektronik" width="807" height="720">
+      </div>
+      <div class="feat-txt">
+        <p class="eyebrow eyebrow-light">Robotika</p>
+        <h3>Custom Chassis Robot</h3>
+        <p>Platform robot beroda empat dengan dudukan ponsel pada tiang, kotak elektronik, dan modul di bagian depan. Sasis, rangka, dan dudukan dirancang khusus mengikuti kebutuhan proyek.</p>
+        <ul class="chips"><li>Penggerak 4 roda</li><li>Dudukan ponsel</li><li>Kotak elektronik</li><li>Modul sensor depan</li></ul>
+        <div class="proj-views" role="group" aria-label="Pilih tampilan Custom Chassis Robot">
+          <button type="button" class="pv on" data-src="biodetect-terakit" data-alt="Custom Chassis Robot terakit: empat roda, tiang dengan dudukan ponsel, dan kotak elektronik putih">Terakit</button>
+          <button type="button" class="pv" data-src="biodetect-terurai" data-alt="Tampak terurai Custom Chassis Robot: roda, rangka, tiang, dudukan ponsel, dan kotak elektronik">Terurai</button>
+        </div>
+        <a class="btn btn-orange" data-wa data-msg="Halo ReezTech, saya tertarik membuat proyek robotika seperti Custom Chassis Robot." href="#kontak">Diskusikan proyek robot</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- LAYANAN -->
+<section class="sec" id="layanan">
+  <div class="container">
+    <header class="sec-h reveal">
+      <p class="eyebrow">Layanan</p>
+      <h2><span class="c-navy">Apa yang Bisa Kami</span> <span class="c-orange">Cetak</span></h2>
+      <p>Lima jenis pekerjaan yang paling sering kami kerjakan. Punya kebutuhan lain? Ceritakan saja.</p>
+    </header>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <div class="svc-vis"><img src="./assets/img/cutout/komponen-kipas-putih-1.webp" alt="Part fungsional putih dengan sirip organik" loading="lazy" width="587" height="544"></div>
+        <h3>Prototipe &amp; Part Fungsional</h3><p>Uji bentuk dan fungsi sebelum produksi. Revisi cepat, biaya terkendali.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="svc-vis"><img src="./assets/img/cutout/enclosure-elektronik.webp" alt="Casing elektronik abu-abu dan hitam" loading="lazy" width="866" height="606"></div>
+        <h3>Casing &amp; Enclosure Elektronik</h3><p>Pas dengan PCB, modul, atau flight controller Anda, lengkap dengan ventilasi dan port.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="svc-vis"><img src="./assets/img/cutout/model-drone-mq9.webp" alt="Miniatur drone sayap panjang hasil cetak 3D" loading="lazy" width="1002" height="650"></div>
+        <h3>Miniatur &amp; Model Skala</h3><p>Maket arsitektur, pesawat, drone, dan display koleksi dengan detail rapi.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="svc-vis"><img src="./assets/img/cutout/topeng-hewan-hitam-1.webp" alt="Topeng kepala hewan hitam low-poly" loading="lazy" width="761" height="568"></div>
+        <h3>Cosplay, Topeng &amp; Props</h3><p>Kostum dan props ukuran nyata, dicetak per bagian lalu dirakit dan difinishing.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="svc-vis svc-ico" aria-hidden="true">
+          <svg viewBox="0 0 120 120" width="120" height="120" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="48" cy="52" r="26" stroke="#0B4A9E"/><circle cx="48" cy="52" r="8" stroke="#0B4A9E"/><path d="M74 62l26 26" stroke="#F47B20"/><circle cx="104" cy="92" r="8" stroke="#F47B20"/><path d="M48 26V12M22 52H8" stroke="#3FA9E0"/></svg>
+        </div>
+        <h3>Merchandise &amp; Custom Order</h3><p>Gantungan kunci, plakat, dan souvenir berlogo untuk event, komunitas, atau brand Anda.</p>
+      </article>
+    </div>
+    <p class="also reveal">Juga melayani: <b>Elektronika</b> <i></i> <b>Robotika</b> <i></i> <b>Drone</b>. <a href="#tentang">Pelajari lebih lanjut</a></p>
+  </div>
+</section>
+
+<!-- GALERI -->
+<section class="sec sec-gray" id="galeri">
+  <div class="container">
+    <header class="sec-h reveal">
+      <p class="eyebrow">Galeri Karya</p>
+      <h2><span class="c-navy">Hasil Cetak</span> <span class="c-orange">Nyata</span></h2>
+      <p>Klik karya untuk melihat detail dan membandingkan foto asli dengan tampilan studio.</p>
+    </header>
+    <div class="filters" id="filters" role="group" aria-label="Filter kategori"></div>
+    <div class="g-grid" id="gGrid" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- PROSES -->
+<section class="sec sec-navy" id="proses">
+  <div class="container">
+    <header class="sec-h reveal">
+      <p class="eyebrow eyebrow-light">Proses Kerja</p>
+      <h2><span class="c-white">Dari Ide ke</span> <span class="c-orange">Genggaman</span></h2>
+      <p class="p-light">Lima langkah yang jelas, supaya Anda tahu apa yang terjadi di setiap tahap.</p>
+    </header>
+    <ol class="tl" id="tl">
+      <li class="tl-i">
+        <span class="node" aria-hidden="true">1</span>
+        <h3>Konsultasi</h3><p>Kirim file STL/OBJ/STEP atau sketsa. Kami cek kelayakan, material, dan estimasi.</p>
+      </li>
+      <li class="tl-i">
+        <span class="node" aria-hidden="true">2</span>
+        <h3>Desain &amp; Slicing</h3><p>Model disiapkan dan diatur untuk kekuatan serta hasil permukaan terbaik.</p>
+        <figure><img src="./assets/img/original-web/slicer-preview.webp" alt="Tampilan software slicer dengan model silinder di build plate" loading="lazy" width="900" height="600"></figure>
+      </li>
+      <li class="tl-i">
+        <span class="node" aria-hidden="true">3</span>
+        <h3>Proses Cetak</h3><p>Dicetak pada printer 3D yang dipantau, satu atau banyak part sekaligus.</p>
+        <figure><img src="./assets/img/original-web/printer-cetak-vas-hitam.webp" alt="Printer 3D sedang mencetak wadah hitam" loading="lazy" width="900" height="1200"></figure>
+      </li>
+      <li class="tl-i">
+        <span class="node" aria-hidden="true">4</span>
+        <h3>Finishing &amp; QC</h3><p>Lepas support, rapikan permukaan, lalu cek ukuran dan kualitas.</p>
+        <figure><img src="./assets/img/original-web/build-plate-part-abu.webp" alt="Build plate penuh part abu-abu hasil cetak" loading="lazy" width="900" height="1200"></figure>
+      </li>
+      <li class="tl-i">
+        <span class="node" aria-hidden="true">5</span>
+        <h3>Packing &amp; Kirim</h3><p>Dikemas aman dan dikirim ke alamat Anda, atau diambil langsung.</p>
+        <figure class="cut"><img src="./assets/img/cutout/box-part-kit.webp" alt="Kit part cetak 3D dalam kotak" loading="lazy" width="707" height="580"></figure>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- MATERIAL -->
+<section class="sec" id="material">
+  <div class="container">
+    <header class="sec-h reveal">
+      <p class="eyebrow">Material</p>
+      <h2><span class="c-navy">Pilih Material yang</span> <span class="c-orange">Tepat</span></h2>
+      <p>Setiap material punya karakter. Ketuk tab untuk membandingkan.</p>
+    </header>
+    <div class="mat reveal">
+      <div class="tabs" id="matTabs" role="tablist" aria-label="Jenis material"></div>
+      <div class="mat-body" id="matBody" role="tabpanel"></div>
+    </div>
+  </div>
+</section>
+
+<!-- MESIN -->
+<section class="sec sec-gray" id="mesin">
+  <div class="container mesin">
+    <div class="mesin-vis reveal">
+      <div class="hs-wrap hs-photo">
+        <img src="./assets/img/original-web/printer-bambu-a1.webp" alt="Printer 3D Bambu Lab A1 di workshop ReezTech" width="1075" height="844" loading="lazy">
+        <button class="hs" style="left:53%;top:30%" data-t="Toolhead &amp; nozzle" data-d="Nozzle stainless steel 0.4 mm, hot end all-metal hingga 300 °C." aria-label="Info toolhead"></button>
+        <button class="hs" style="left:36%;top:54%" data-t="Build plate" data-d="Volume cetak 256 × 256 × 256 mm dengan plat PEI yang bisa dilepas." aria-label="Info build plate"></button>
+        <button class="hs" style="left:73%;top:80%" data-t="Layar sentuh" data-d="Pantau dan kontrol cetakan langsung dari mesin." aria-label="Info layar"></button>
+        <button class="hs" style="left:20%;top:72%" data-t="Kalibrasi otomatis" data-d="Kalibrasi penuh otomatis dan kompensasi aliran aktif untuk hasil konsisten." aria-label="Info kalibrasi"></button>
+      </div>
+      <p class="hs-tip" id="hsTip">Ketuk titik oranye untuk melihat keunggulan mesin.</p>
+    </div>
+    <div class="mesin-txt reveal">
+      <p class="eyebrow">Mesin &amp; Workshop</p>
+      <h2><span class="c-navy">Dicetak di</span> <span class="c-orange">Workshop Kami</span></h2>
+      <p>Setiap pesanan dicetak langsung di workshop ReezTech dengan <b>Bambu Lab A1</b>, printer FDM berkualitas tinggi yang akurat dan konsisten, dari desain sampai perakitan elektronik dan robotika.</p>
+      <div class="polas">
+        <figure class="pol p1"><img src="./assets/img/original-web/workshop-model-arsitektur.webp" alt="Maket arsitektur kecil di atas build plate" loading="lazy" width="600" height="450"><figcaption>Maket arsitektur</figcaption></figure>
+        <figure class="pol p2"><img src="./assets/img/original-web/drone-lapangan.webp" alt="Drone diuji di lapangan rumput" loading="lazy" width="450" height="800"><figcaption>Uji drone</figcaption></figure>
+        <figure class="pol p3"><img src="./assets/img/original-web/robot-kendaraan.webp" alt="Robot beroda dengan elektronik terbuka" loading="lazy" width="450" height="800"><figcaption>Proyek robot</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FORM -->
+<section class="sec" id="kontak">
+  <div class="container form-wrap">
+    <header class="sec-h reveal">
+      <p class="eyebrow">Estimasi Pesanan</p>
+      <h2><span class="c-navy">Ceritakan</span> <span class="c-orange">Kebutuhan Anda</span></h2>
+      <p>Isi singkat di bawah, lalu kirim lewat email. Kami balas dengan estimasi.</p>
+    </header>
+    <form class="form reveal" id="orderForm" novalidate>
+      <label>Nama<input name="nama" autocomplete="name" placeholder="Nama Anda"></label>
+      <label>Jenis layanan
+        <select name="layanan">
+          <option>Prototipe &amp; Part Fungsional</option><option>Casing / Enclosure Elektronik</option><option>Miniatur &amp; Model Skala</option><option>Cosplay, Topeng &amp; Props</option><option>Merchandise &amp; Custom Order</option><option>Lainnya</option>
+        </select></label>
+      <label>Material
+        <select name="material"><option>PLA</option><option>PETG</option><option>TPU (fleksibel)</option><option>Belum tahu, mohon saran</option></select></label>
+      <label>Jumlah<input name="jumlah" type="number" min="1" value="1"></label>
+      <label>Perkiraan ukuran<input name="ukuran" placeholder="mis. 10 × 5 × 3 cm"></label>
+      <label>Referensi (opsional)<input name="file" type="file"><small>File tidak terunggah; lampirkan langsung di email yang terbuka.</small></label>
+      <label class="full">Catatan<textarea name="catatan" rows="3" placeholder="Warna, fungsi, batas waktu, dll."></textarea></label>
+      <button class="btn btn-orange full" type="submit">Kirim via Email <svg class="ico-rocket" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19l-1.5 1.5M14 10l-4 4M9 15c-2 .5-3 2-3 4 2 0 3.5-1 4-3M14.5 9.5C17 7 19 5 21 3c0 3-1.5 6.5-4.5 9L14.5 9.5zM12 6.5C10 6 8 6.5 6 9l3 3"/></svg></button>
+    </form>
+    <div class="store reveal">
+      <p>Atau hubungi kami lewat WhatsApp, atau belanja langsung di toko online kami</p>
+      <div class="store-btns">
+        <a class="btn btn-store btn-wa" data-wa data-msg="Halo ReezTech, saya ingin bertanya soal pesanan 3D print." href="https://wa.me/6287785977081" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>WhatsApp</a>
+        <a class="btn btn-store" href="https://www.tokopedia.com/reeztech" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/></svg>Tokopedia</a>
+        <a class="btn btn-store" href="https://shopee.co.id/reeztech" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4zM3 6h18M16 10a4 4 0 01-8 0"/></svg>Shopee</a>
+        <a class="btn btn-store" href="mailto:reeztechcorp@gmail.com"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>reeztechcorp@gmail.com</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TENTANG -->
+<section class="sec sec-gray" id="tentang">
+  <div class="container about">
+    <div class="about-pic reveal">
+      <div class="frame"><img src="./assets/img/original-web/tim-reeztech.webp" alt="Tim ReezTech di workshop" loading="lazy" width="500" height="800"></div>
+    </div>
+    <div class="about-txt reveal">
+      <p class="eyebrow">Tentang Kami</p>
+      <h2><span class="c-navy">Teknologi untuk</span> <span class="c-orange">Ide Anda</span></h2>
+      <p>Semua berawal dari kebutuhan tim riset robot akan cetak 3D yang terus meningkat. Permintaan dari tim-tim lain dan lingkungan sekitar kampus pun ikut bertambah, hingga kami memutuskan membeli mesin cetak 3D sendiri dan menjalankannya sebagai bisnis. Kini ReezTech hadir sebagai jasa 3D print di Medan, melayani elektronika, robotika, drone, dan 3D print. Medan belum banyak jasa cetak 3D, jadi kami ingin dekat dengan tim, kampus, dan komunitas di sekitar kita.</p>
+      <p>Yang membuat kami berbeda: Anda bisa memesan di waktu yang fleksibel, cocok ketika Anda dikejar tenggat.</p>
+      <ul class="vals">
+        <li><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#0B4A9E" stroke-width="3" stroke-linejoin="round"><path d="M24 6l15 8.5v19L24 42 9 33.5v-19z"/><circle cx="24" cy="24" r="6" stroke="#F47B20"/></svg><div><b>Presisi</b><span>Ukuran dan toleransi dicek sebelum dikirim.</span></div></li>
+        <li><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#0B4A9E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="9"/><path d="M24 4v7M24 37v7M4 24h7M37 24h7M10 10l5 5M33 33l5 5M38 10l-5 5M15 33l-5 5" stroke="#F47B20"/></svg><div><b>Cepat</b><span>Prototipe dikerjakan efisien, revisi pun gesit.</span></div></li>
+        <li><svg viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="#0B4A9E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M8 10h32v22H22l-9 8v-8H8z"/><path d="M16 18h16M16 24h10" stroke="#F47B20"/></svg><div><b>Komunikatif</b><span>Update jelas dari konsultasi sampai pengiriman.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec" id="faq">
+  <div class="container faq-wrap">
+    <header class="sec-h reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2><span class="c-navy">Pertanyaan</span> <span class="c-orange">Umum</span></h2>
+    </header>
+    <div class="faq reveal">
+      <details><summary>File apa yang bisa diterima?</summary><p>STL, OBJ, 3MF, atau STEP. Belum punya file? Kirim sketsa atau foto referensi, kami bantu rancang. Biaya desain Rp75.000 per jam.</p></details>
+      <details><summary>Berapa lama pengerjaannya?</summary><p>Estimasi standar 1–3 hari, tergantung antrian cetak dan ukuran part.</p></details>
+      <details><summary>Apakah ada minimal order?</summary><p>Minimal order 20 gram. Filamen Rp1.000 per gram, dan biaya mesin Rp5.000 per jam.</p></details>
+      <details><summary>Bagaimana cara pengirimannya?</summary><p>Pengiriman melalui JNT, JNE, atau SiCepat. Gratis ongkir untuk pesanan di atas 250 gram, khusus area Kota Medan dan sekitarnya.</p></details>
+      <details><summary>Bisakah revisi setelah dicetak?</summary><p>Kami sarankan uji cetak satu unit dahulu untuk memastikan ukuran dan bentuk. Revisi desain maksimal 2 kali. Revisi cetak dihitung ulang sesuai gram filamen dan jam cetak yang terpakai.</p></details>
+      <details><summary>Bisa pesan elektronik, robot, atau drone juga?</summary><p>Bisa. ReezTech juga melayani elektronika, robotika, dan drone. Hubungi kami untuk diskusi proyek.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="container foot-in">
+    <div class="foot-brand">
+      <img src="./assets/img/logo-mark.png" alt="" width="56" height="56">
+      <div><b><span class="c-white">Reez</span><span class="c-orange">Tech</span></b><p>Electronics • Robotics • Drone • 3D Print</p><p>Jasa 3D print di Medan dan sekitarnya</p></div>
+    </div>
+    <div><p class="fh">Menu</p><a href="#proyek">Proyek</a><a href="#layanan">Layanan</a><a href="#galeri">Galeri</a><a href="#proses">Proses</a><a href="#material">Material</a></div>
+    <div><p class="fh">Kontak</p><a href="https://wa.me/6287785977081" target="_blank" rel="noopener">WhatsApp 0877-8597-7081</a><a href="mailto:reeztechcorp@gmail.com">reeztechcorp@gmail.com</a><a href="https://www.tokopedia.com/reeztech" target="_blank" rel="noopener">Tokopedia</a><a href="https://shopee.co.id/reeztech" target="_blank" rel="noopener">Shopee</a></div>
+  </div>
+  <p class="copy">© <span id="yr"></span> ReezTech. Semua hak dilindungi.</p>
+</footer>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+  <button class="lb-x" id="lbX" aria-label="Tutup">×</button>
+  <button class="lb-n lb-prev" id="lbPrev" aria-label="Sebelumnya">‹</button>
+  <button class="lb-n lb-next" id="lbNext" aria-label="Berikutnya">›</button>
+  <div class="lb-card">
+    <div class="lb-vis">
+      <div class="cmp" id="cmp">
+        <img class="cmp-a" id="cmpA" alt="Foto asli">
+        <div class="cmp-b" id="cmpBWrap"><img id="cmpB" alt="Tampilan studio"></div>
+        <span class="cmp-l cmp-la">Foto Asli</span><span class="cmp-l cmp-lb">Studio</span>
+        <input type="range" min="0" max="100" value="100" id="cmpR" aria-label="Geser untuk membandingkan foto asli dan tampilan studio">
+        <i class="cmp-bar" id="cmpBar"></i>
+      </div>
+    </div>
+    <div class="lb-info">
+      <p class="eyebrow" id="lbCat"></p>
+      <h3 id="lbTitle"></h3>
+      <p id="lbDesc"></p>
+      <dl><div><dt>Material</dt><dd id="lbMat"></dd></div><div><dt>Ukuran</dt><dd id="lbSize"></dd></div><div><dt>Waktu cetak</dt><dd id="lbTime"></dd></div></dl>
+      <a class="btn btn-orange" id="lbWa" data-wa href="#kontak">Pesan serupa via WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<aside aria-label="Kontak cepat"><a class="wa-float" data-wa data-msg="Halo ReezTech, saya ingin bertanya soal 3D print." href="https://wa.me/6287785977081" target="_blank" rel="noopener" aria-label="Chat WhatsApp ReezTech"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a></aside>
+<button class="totop" id="toTop" aria-label="Kembali ke atas">↑</button>
+
+<script src="./js/main.js"></script>
+<script src="./js/gallery.js"></script>
+</body>
+</html>

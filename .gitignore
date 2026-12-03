@@ -1,0 +1,4 @@
+# foto asli resolusi penuh tidak perlu ikut dipublikasikan
+assets/img/original/
+__pycache__/
+.DS_Store

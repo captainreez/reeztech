@@ -1,0 +1,79 @@
+[
+  {
+    "id": "drone-mq9",
+    "nama": "Miniatur Drone Sayap Panjang",
+    "kategori": "Miniatur",
+    "cutout": "model-drone-mq9",
+    "original": "model-drone-mq9",
+    "material": "PETG",
+    "ukuran": "",
+    "waktu": "",
+    "deskripsi": "Model skala drone bersayap panjang lengkap dengan stand segitiga. Cocok untuk display, koleksi, atau maket presentasi."
+  },
+  {
+    "id": "enclosure",
+    "nama": "Casing Elektronik Custom",
+    "kategori": "Enclosure",
+    "cutout": "enclosure-elektronik",
+    "original": "enclosure-elektronik",
+    "material": "PLA",
+    "ukuran": "",
+    "waktu": "",
+    "deskripsi": "Enclosure untuk modul elektronik dan flight controller dengan lubang ventilasi serta cutout port yang disesuaikan dengan komponennya."
+  },
+  {
+    "id": "topeng-1",
+    "nama": "Kepala Topeng Hewan (Low-poly)",
+    "kategori": "Cosplay",
+    "cutout": "topeng-hewan-hitam-1",
+    "original": "topeng-hewan-hitam-1",
+    "material": "PETG",
+    "ukuran": "",
+    "waktu": "",
+    "deskripsi": "Topeng kepala hewan bergaya low-poly untuk cosplay dan props. Bisa dicetak per bagian lalu dirakit dan difinishing."
+  },
+  {
+    "id": "vas-aero",
+    "nama": "Prototipe Wadah Kotak Teks Timbul",
+    "kategori": "Prototipe",
+    "cutout": "vas-aero-putih",
+    "original": "vas-aero-putih",
+    "material": "PLA",
+    "ukuran": "",
+    "waktu": "",
+    "deskripsi": "Wadah kotak tinggi dengan teks timbul dan slot ventilasi, bersama corong dan ring pendukung. Contoh pencetakan teks dan detail kecil."
+  },
+  {
+    "id": "kipas-1",
+    "nama": "Prototipe Rumah Komponen Bersirip",
+    "kategori": "Prototipe",
+    "cutout": "komponen-kipas-putih-1",
+    "original": "komponen-kipas-putih-1",
+    "material": "PLA",
+    "ukuran": "",
+    "waktu": "",
+    "deskripsi": "Part fungsional dengan sirip organik dan struktur penyangga. Contoh geometri kompleks yang sulit dibuat dengan cara konvensional."
+  },
+  {
+    "id": "kit",
+    "nama": "Prototipe Kit Part Cetak (Runner)",
+    "kategori": "Prototipe",
+    "cutout": "box-part-kit",
+    "original": "box-part-kit",
+    "material": "PLA",
+    "ukuran": "",
+    "waktu": "",
+    "deskripsi": "Banyak part kecil dicetak dalam satu rangka seperti kit model, praktis untuk produksi massal skala kecil."
+  },
+  {
+    "id": "custom-3d",
+    "nama": "Custom 3D Model",
+    "kategori": "Custom",
+    "cutout": "rangka-stand-putih",
+    "original": "rangka-stand-putih",
+    "material": "PLA / PETG",
+    "ukuran": "",
+    "waktu": "",
+    "deskripsi": "Model 3D kustom sesuai kebutuhan Anda: dari sketsa atau gambar, kami rancang dan cetak menjadi part yang pas."
+  }
+]
