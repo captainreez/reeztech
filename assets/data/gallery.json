@@ -8,7 +8,11 @@
     "material": "PETG",
     "ukuran": "",
     "waktu": "",
-    "deskripsi": "Model skala drone bersayap panjang lengkap dengan stand segitiga. Cocok untuk display, koleksi, atau maket presentasi."
+    "deskripsi": "Model skala drone bersayap panjang lengkap dengan stand segitiga. Cocok untuk display, koleksi, atau maket presentasi.",
+    "en": {
+      "nama": "Long-Wing Drone Miniature",
+      "deskripsi": "A scale model of a long-wing drone complete with a triangular stand. Great for display, collections, or presentation models."
+    }
   },
   {
     "id": "enclosure",
@@ -19,7 +23,11 @@
     "material": "PLA",
     "ukuran": "",
     "waktu": "",
-    "deskripsi": "Enclosure untuk modul elektronik dan flight controller dengan lubang ventilasi serta cutout port yang disesuaikan dengan komponennya."
+    "deskripsi": "Enclosure untuk modul elektronik dan flight controller dengan lubang ventilasi serta cutout port yang disesuaikan dengan komponennya.",
+    "en": {
+      "nama": "Custom Electronics Enclosure",
+      "deskripsi": "An enclosure for electronic modules and flight controllers, with ventilation holes and port cutouts tailored to the components."
+    }
   },
   {
     "id": "topeng-1",
@@ -30,7 +38,11 @@
     "material": "PETG",
     "ukuran": "",
     "waktu": "",
-    "deskripsi": "Topeng kepala hewan bergaya low-poly untuk cosplay dan props. Bisa dicetak per bagian lalu dirakit dan difinishing."
+    "deskripsi": "Topeng kepala hewan bergaya low-poly untuk cosplay dan props. Bisa dicetak per bagian lalu dirakit dan difinishing.",
+    "en": {
+      "nama": "Animal Head Mask (Low-poly)",
+      "deskripsi": "A low-poly animal head mask for cosplay and props. Can be printed in sections, then assembled and finished."
+    }
   },
   {
     "id": "vas-aero",
@@ -41,7 +53,11 @@
     "material": "PLA",
     "ukuran": "",
     "waktu": "",
-    "deskripsi": "Wadah kotak tinggi dengan teks timbul dan slot ventilasi, bersama corong dan ring pendukung. Contoh pencetakan teks dan detail kecil."
+    "deskripsi": "Wadah kotak tinggi dengan teks timbul dan slot ventilasi, bersama corong dan ring pendukung. Contoh pencetakan teks dan detail kecil.",
+    "en": {
+      "nama": "Embossed-Text Box Container Prototype",
+      "deskripsi": "A tall box container with embossed text and ventilation slots, along with a funnel and support ring. An example of text and small-detail printing."
+    }
   },
   {
     "id": "kipas-1",
@@ -52,7 +68,11 @@
     "material": "PLA",
     "ukuran": "",
     "waktu": "",
-    "deskripsi": "Part fungsional dengan sirip organik dan struktur penyangga. Contoh geometri kompleks yang sulit dibuat dengan cara konvensional."
+    "deskripsi": "Part fungsional dengan sirip organik dan struktur penyangga. Contoh geometri kompleks yang sulit dibuat dengan cara konvensional.",
+    "en": {
+      "nama": "Finned Component Housing Prototype",
+      "deskripsi": "A functional part with organic fins and support structure. An example of complex geometry that is hard to make conventionally."
+    }
   },
   {
     "id": "kit",
@@ -63,7 +83,11 @@
     "material": "PLA",
     "ukuran": "",
     "waktu": "",
-    "deskripsi": "Banyak part kecil dicetak dalam satu rangka seperti kit model, praktis untuk produksi massal skala kecil."
+    "deskripsi": "Banyak part kecil dicetak dalam satu rangka seperti kit model, praktis untuk produksi massal skala kecil.",
+    "en": {
+      "nama": "Printed Part Kit Prototype (Runner)",
+      "deskripsi": "Many small parts printed on one frame like a model kit, practical for small-scale mass production."
+    }
   },
   {
     "id": "custom-3d",
@@ -74,6 +98,10 @@
     "material": "PLA / PETG",
     "ukuran": "",
     "waktu": "",
-    "deskripsi": "Model 3D kustom sesuai kebutuhan Anda: dari sketsa atau gambar, kami rancang dan cetak menjadi part yang pas."
+    "deskripsi": "Model 3D kustom sesuai kebutuhan Anda: dari sketsa atau gambar, kami rancang dan cetak menjadi part yang pas.",
+    "en": {
+      "nama": "Custom 3D Model",
+      "deskripsi": "A custom 3D model made to your needs: from a sketch or drawing, we design and print it into a part that fits."
+    }
   }
 ]

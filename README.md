@@ -39,3 +39,6 @@ git push -u origin main
 Di GitHub: **Settings → Pages → Source: Deploy from a branch → Branch `main`, folder `/ (root)` → Save**. Situs tayang di `https://USERNAME.github.io/NAMA-REPO/`.
 
 Domain sendiri: buat file `CNAME` berisi nama domain, lalu atur di Settings → Pages.
+
+## Bahasa (EN / ID)
+Bahasa default adalah Inggris. Teks di `index.html` ditulis dalam bahasa Inggris, terjemahan Indonesia ada di `js/i18n-dict.js` (kamus EN → ID, dicocokkan per teks persis). Mengubah kalimat di `index.html` berarti kunci kamusnya ikut diubah supaya terjemahan ID tetap jalan. Teks dinamis (galeri, material, form) ada langsung di `js/main.js` dan `js/gallery.js` (`pick(en, id)`) serta `assets/data/gallery.json` (blok `en`). Pilihan bahasa pengunjung tersimpan di browser; `?lang=id` membuka versi Indonesia.

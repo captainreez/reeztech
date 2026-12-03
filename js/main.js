@@ -9,21 +9,20 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const canHover = matchMedia('(hover: hover)').matches;
 
-  window.ReezMail = (msg, subject = 'Pesanan / konsultasi 3D print') => `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(msg)}`;
+  const L = window.ReezLang, pick = (en, id) => (L ? L.pick(en, id) : en);
+  window.ReezMail = (msg, subject = pick('3D print order / consultation', 'Pesanan / konsultasi 3D print')) => `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(msg)}`;
 
   const WA='6287785977081';
   window.ReezWA = (msg) => `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
-  // Tautan WhatsApp (data-wa)
-  $$('[data-wa]').forEach(a => {
-    const msg = a.dataset.msg || 'Halo ReezTech, saya ingin bertanya.';
-    if (a.id !== 'lbWa') { a.href = ReezWA(msg); a.target = '_blank'; a.rel = 'noopener'; }
-  });
-
-  // Tautan email (data-mail)
-  $$('[data-mail]').forEach(a => {
-    const msg = a.dataset.msg || 'Halo ReezTech, saya ingin bertanya.';
-    if (a.id !== 'lbWa') a.href = ReezMail(msg);
-  });
+  // Tautan WhatsApp (data-wa) dan email (data-mail); dipasang ulang saat bahasa berganti
+  const linkContact = () => {
+    const dflt = pick("Hello ReezTech, I'd like to ask a question.", 'Halo ReezTech, saya ingin bertanya.');
+    $$('[data-wa]').forEach(a => {
+      if (a.id !== 'lbWa') { a.href = ReezWA(a.dataset.msg || dflt); a.target = '_blank'; a.rel = 'noopener'; }
+    });
+    $$('[data-mail]').forEach(a => { if (a.id !== 'lbWa') a.href = ReezMail(a.dataset.msg || dflt); });
+  };
+  linkContact();
 
   // Loader
   const loader = $('#loader');
@@ -41,7 +40,7 @@
   toTop.onclick = () => scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
 
   const burger = $('#burger'), menu = $('#menu');
-  const setMenu = (o) => { menu.classList.toggle('open', o); burger.setAttribute('aria-expanded', o); burger.setAttribute('aria-label', o ? 'Tutup menu' : 'Buka menu'); };
+  const setMenu = (o) => { menu.classList.toggle('open', o); burger.setAttribute('aria-expanded', o); burger.setAttribute('aria-label', o ? pick('Close menu', 'Tutup menu') : pick('Open menu', 'Buka menu')); };
   burger.onclick = () => setMenu(!menu.classList.contains('open'));
   $$('#menu a').forEach(a => a.addEventListener('click', () => setMenu(false)));
   addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
@@ -80,18 +79,18 @@
 
   // Carousel 3D hero
   const items = [
-    ['kr260-case-depan', 'Casing KR260', 'Casing kustom Kria KR260'],
-    ['biodetect-terakit', 'Custom Chassis Robot', 'Custom Chassis Robot'],
-    ['model-drone-mq9', 'Miniatur Drone', 'Miniatur drone sayap panjang dengan stand'],
-    ['topeng-hewan-hitam-1', 'Topeng Cosplay', 'Topeng kepala hewan hitam'],
-    ['komponen-kipas-putih-1', 'Prototipe Part', 'Prototipe rumah komponen bersirip'],
+    ['kr260-case-depan', ['KR260 Case', 'Casing KR260'], ['Custom Kria KR260 case', 'Casing kustom Kria KR260']],
+    ['biodetect-terakit', ['Custom Chassis Robot', 'Custom Chassis Robot'], ['Custom Chassis Robot', 'Custom Chassis Robot']],
+    ['model-drone-mq9', ['Drone Miniature', 'Miniatur Drone'], ['Long-wing drone miniature with stand', 'Miniatur drone sayap panjang dengan stand']],
+    ['topeng-hewan-hitam-1', ['Cosplay Mask', 'Topeng Cosplay'], ['Black animal head mask', 'Topeng kepala hewan hitam']],
+    ['komponen-kipas-putih-1', ['Prototype Part', 'Prototipe Part'], ['Finned component housing prototype', 'Prototipe rumah komponen bersirip']],
   ];
   const ring = $('#ring'), stage = $('#stage'), ringName = $('#ringName');
   const N = items.length, STEP = 360 / N;
   const R = () => (innerWidth < 600 ? 125 : 225);
   items.forEach(([f, , alt], i) => {
     const d = document.createElement('div'); d.className = 'it';
-    const im = new Image(); im.src = `./assets/img/cutout/${f}.webp`; im.alt = alt; im.draggable = false;
+    const im = new Image(); im.src = `./assets/img/cutout/${f}.webp`; im.alt = pick(...alt); im.draggable = false;
     if (i) im.loading = 'lazy'; d.appendChild(im); ring.appendChild(d);
   });
   const els = $$('.it', ring);
@@ -111,7 +110,7 @@
       el.style.zIndex = Math.round(z * 10) + 10;
       if (z > bz) { bz = z; best = i; }
     });
-    if (best !== last) { last = best; ringName.textContent = items[best][1]; }
+    if (best !== last) { last = best; ringName.textContent = pick(...items[best][1]); }
   };
   const loop = () => { if (!drag) ry += vel; paint(); requestAnimationFrame(loop); };
   stage.addEventListener('pointerdown', e => { drag = true; lx = e.clientX; stage.setPointerCapture(e.pointerId); });
@@ -124,17 +123,23 @@
 
   // Material
   const mats = [
-    { n: 'PLA', t: 'Mudah, detail tajam', d: 'Pilihan paling umum untuk prototipe, miniatur, dan display. Mudah dicetak dengan permukaan halus.', u: ['Prototipe visual & maket', 'Miniatur dan koleksi', 'Part non-struktural'], b: [3, 1, 1, 5], k: 'Getas dan kurang tahan panas (melunak sekitar 55–60 °C).' },
-    { n: 'PETG', t: 'Kuat & tahan lembab', d: 'Seimbang antara kekuatan, kelenturan, dan ketahanan kimia. Cocok untuk part yang dipakai harian.', u: ['Casing elektronik', 'Part fungsional', 'Wadah / part terkena air'], b: [4, 3, 3, 4], k: 'Permukaan sedikit lebih licin dan bisa meninggalkan benang tipis.' },
-    { n: 'TPU', t: 'Fleksibel & lentur', d: 'Material karet yang menyerap benturan dan bisa ditekuk tanpa patah.', u: ['Bumper & peredam getar', 'Sol / grip / gasket', 'Casing pelindung'], b: [2, 5, 2, 3], k: 'Dicetak lambat; detail sangat halus lebih sulit.' },
+    { n: 'PLA', en: { t: 'Easy, sharp detail', d: 'The most common choice for prototypes, miniatures, and displays. Easy to print with a smooth surface.', u: ['Visual prototypes & models', 'Miniatures and collectibles', 'Non-structural parts'], k: 'Brittle and not very heat resistant (softens around 55–60 °C).' },
+      id: { t: 'Mudah, detail tajam', d: 'Pilihan paling umum untuk prototipe, miniatur, dan display. Mudah dicetak dengan permukaan halus.', u: ['Prototipe visual & maket', 'Miniatur dan koleksi', 'Part non-struktural'], k: 'Getas dan kurang tahan panas (melunak sekitar 55–60 °C).' }, b: [3, 1, 1, 5] },
+    { n: 'PETG', en: { t: 'Strong & moisture resistant', d: 'A balance of strength, flexibility, and chemical resistance. Suited to parts used every day.', u: ['Electronics enclosures', 'Functional parts', 'Containers / parts exposed to water'], k: 'The surface is slightly glossier and can leave thin strings.' },
+      id: { t: 'Kuat & tahan lembab', d: 'Seimbang antara kekuatan, kelenturan, dan ketahanan kimia. Cocok untuk part yang dipakai harian.', u: ['Casing elektronik', 'Part fungsional', 'Wadah / part terkena air'], k: 'Permukaan sedikit lebih licin dan bisa meninggalkan benang tipis.' }, b: [4, 3, 3, 4] },
+    { n: 'TPU', en: { t: 'Flexible & elastic', d: 'A rubber-like material that absorbs impact and bends without breaking.', u: ['Bumpers & vibration dampers', 'Soles / grips / gaskets', 'Protective cases'], k: 'Prints slowly; very fine detail is harder to achieve.' },
+      id: { t: 'Fleksibel & lentur', d: 'Material karet yang menyerap benturan dan bisa ditekuk tanpa patah.', u: ['Bumper & peredam getar', 'Sol / grip / gasket', 'Casing pelindung'], k: 'Dicetak lambat; detail sangat halus lebih sulit.' }, b: [2, 5, 2, 3] },
   ];
   const tabs = $('#matTabs'), body = $('#matBody');
-  const lab = ['Kekuatan', 'Kelenturan', 'Tahan panas', 'Detail'];
+  const labs = { en: ['Strength', 'Flexibility', 'Heat resistance', 'Detail'], id: ['Kekuatan', 'Kelenturan', 'Tahan panas', 'Detail'] };
+  let matIdx = 0;
   const showMat = (i) => {
+    matIdx = i;
+    const lg = L ? L.lang : 'en', lab = labs[lg];
     $$('.tab', tabs).forEach((b, j) => b.setAttribute('aria-selected', j === i));
-    const m = mats[i];
+    const m = { n: mats[i].n, b: mats[i].b, ...mats[i][lg] };
     body.id = 'matBody'; body.setAttribute('aria-labelledby', 'tab' + i);
-    body.innerHTML = `<div><h3>${m.n} <small style="font-weight:500;color:#555B63;font-size:.9rem">— ${m.t}</small></h3><p>${m.d}</p><ul>${m.u.map(x => `<li>${x}</li>`).join('')}</ul><p style="margin-top:.8rem;font-size:.88rem"><b>Catatan:</b> ${m.k}</p></div>
+    body.innerHTML = `<div><h3>${m.n} <small style="font-weight:500;color:#555B63;font-size:.9rem">— ${m.t}</small></h3><p>${m.d}</p><ul>${m.u.map(x => `<li>${x}</li>`).join('')}</ul><p style="margin-top:.8rem;font-size:.88rem"><b>${lg === 'id' ? 'Catatan' : 'Note'}:</b> ${m.k}</p></div>
     <div class="bars">${m.b.map((v, k) => `<div class="bar"><label><span>${lab[k]}</span><span>${v}/5</span></label><div><i data-w="${v * 20}"></i></div></div>`).join('')}</div>`;
     requestAnimationFrame(() => requestAnimationFrame(() => $$('.bar i', body).forEach(b => b.style.width = b.dataset.w + '%')));
   };
@@ -146,11 +151,12 @@
 
   // Hotspot printer
   const tip = $('#hsTip');
+  const showHs = (h) => {
+    $$('.hs').forEach(x => x.classList.remove('on')); h.classList.add('on');
+    tip.innerHTML = `<b>${h.dataset.t}</b><br>${h.dataset.d}`;
+  };
   $$('.hs').forEach(h => {
-    const show = () => {
-      $$('.hs').forEach(x => x.classList.remove('on')); h.classList.add('on');
-      tip.innerHTML = `<b>${h.dataset.t}</b><br>${h.dataset.d}`;
-    };
+    const show = () => showHs(h);
     h.addEventListener('click', show); h.addEventListener('mouseenter', () => canHover && show()); h.addEventListener('focus', show);
   });
 
@@ -162,7 +168,7 @@
       $$('.pv', card).forEach(x => x.classList.toggle('on', x === b));
       img.classList.add('swap');
       setTimeout(() => {
-        img.src = `./assets/img/cutout/${b.dataset.src}.webp`; img.alt = b.dataset.alt;
+        img.src = `./assets/img/cutout/${b.dataset.src}.webp`; img.alt = b.dataset.alt; card.dataset.swapped = '1';
         img.onload = () => img.classList.remove('swap');
       }, reduce ? 0 : 220);
     }));
@@ -172,7 +178,8 @@
   $('#orderForm').addEventListener('submit', (e) => {
     e.preventDefault();
     const f = new FormData(e.target), g = (k) => (f.get(k) || '').toString().trim();
-    const msg = [
+    const id = L && L.lang === 'id';
+    const msg = (id ? [
       'Halo ReezTech, saya ingin minta estimasi cetak 3D.',
       g('nama') && `Nama: ${g('nama')}`,
       `Layanan: ${g('layanan')}`,
@@ -181,8 +188,27 @@
       g('ukuran') && `Perkiraan ukuran: ${g('ukuran')}`,
       g('catatan') && `Catatan: ${g('catatan')}`,
       'Saya lampirkan file/referensi pada email ini.',
-    ].filter(Boolean).join('\n');
-    location.href = ReezMail(msg, `Estimasi: ${g('layanan')}`);
+    ] : [
+      'Hello ReezTech, I would like to request a 3D printing estimate.',
+      g('nama') && `Name: ${g('nama')}`,
+      `Service: ${g('layanan')}`,
+      `Material: ${g('material')}`,
+      `Quantity: ${g('jumlah') || 1}`,
+      g('ukuran') && `Estimated size: ${g('ukuran')}`,
+      g('catatan') && `Notes: ${g('catatan')}`,
+      "I'll attach the file/reference to this email.",
+    ]).filter(Boolean).join('\n');
+    location.href = ReezMail(msg, `${id ? 'Estimasi' : 'Estimate'}: ${g('layanan')}`);
+  });
+
+  // Ganti bahasa: segarkan bagian yang dibuat lewat JS
+  document.addEventListener('langchange', () => {
+    linkContact();
+    setMenu(menu.classList.contains('open'));
+    last = -1; els.forEach((el, i) => { el.firstChild.alt = pick(...items[i][2]); });
+    showMat(matIdx);
+    const on = $('.hs.on'); if (on) showHs(on);
+    $$('[data-proj]').forEach(card => { if (card.dataset.swapped) { const b = $('.pv.on', card); if (b) $('.proj-img', card).alt = b.dataset.alt; } });
   });
 
   $('#yr').textContent = new Date().getFullYear();
