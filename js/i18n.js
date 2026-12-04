@@ -1,14 +1,14 @@
-/* ReezTech — bahasa EN (default) / ID. Teks statis diganti lewat kamus EN→ID; teks dinamis memakai ReezLang.pick(en, id). */
+/* ReezTech — bahasa ID (default) / EN. Teks statis diganti lewat kamus EN→ID; teks dinamis memakai ReezLang.pick(en, id). */
 (() => {
   'use strict';
   const DICT = window.REEZ_DICT || {};
   const ATTR = ['alt', 'aria-label', 'placeholder', 'content', 'data-msg', 'data-t', 'data-d', 'data-alt'];
   const KEY = 'reez-lang';
-  let lang = 'en';
+  let lang = 'id';
   try {
     const q = new URLSearchParams(location.search).get('lang');
     const s = localStorage.getItem(KEY);
-    lang = (q === 'id' || q === 'en') ? q : (s === 'id' || s === 'en' ? s : 'en');
+    lang = (q === 'id' || q === 'en') ? q : (s === 'id' || s === 'en' ? s : 'id');
   } catch (e) { /* storage tidak tersedia */ }
 
   const recs = [];
